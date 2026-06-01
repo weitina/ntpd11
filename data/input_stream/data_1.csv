@@ -1,0 +1,9 @@
+event_time,user_id,category,amount,status
+2026-06-01 16:37:22,u009,books,61.55,paid
+2026-06-01 16:37:22,u010,food,200.11,pending
+2026-06-01 16:37:22,u002,electronics,306.24,paid
+2026-06-01 16:37:22,u003,books,148.08,failed
+2026-06-01 16:37:22,u001,books,102.65,failed
+2026-06-01 16:37:22,u008,clothing,183.58,failed
+2026-06-01 16:37:22,u009,electronics,331.87,pending
+2026-06-01 16:37:22,u002,toys,199.69,failed

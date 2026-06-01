@@ -1,0 +1,13 @@
+event_time,user_id,category,amount,status
+2026-06-01 16:39:22,u006,toys,155.7,paid
+2026-06-01 16:39:22,u004,electronics,194.85,paid
+2026-06-01 16:39:22,u010,electronics,250.16,failed
+2026-06-01 16:24:22,u003,books,311.55,paid
+2026-06-01 16:39:22,u008,toys,115.17,failed
+2026-06-01 16:39:22,u009,electronics,251.42,paid
+2026-06-01 16:24:22,u006,food,329.01,failed
+2026-06-01 16:39:22,u008,electronics,60.79,pending
+2026-06-01 16:39:22,u007,food,364.79,failed
+2026-06-01 16:39:22,u010,toys,28.25,failed
+2026-06-01 16:39:22,u003,clothing,59.76,pending
+2026-06-01 16:39:22,u009,clothing,384.47,pending

@@ -1,0 +1,13 @@
+v1
+{"path":"file:///C:/Studia/lab11/data/input_stream/data_1.csv","timestamp":1780323890758,"batchId":0}
+{"path":"file:///C:/Studia/lab11/data/input_stream/data_2.csv","timestamp":1780323900767,"batchId":0}
+{"path":"file:///C:/Studia/lab11/data/input_stream/data_3.csv","timestamp":1780323910768,"batchId":0}
+{"path":"file:///C:/Studia/lab11/data/input_stream/data_4.csv","timestamp":1780323920770,"batchId":1}
+{"path":"file:///C:/Studia/lab11/data/input_stream/data_5.csv","timestamp":1780323930776,"batchId":2}
+{"path":"file:///C:/Studia/lab11/data/input_stream/data_6.csv","timestamp":1780323940778,"batchId":3}
+{"path":"file:///C:/Studia/lab11/data/input_stream/data_7.csv","timestamp":1780323950781,"batchId":4}
+{"path":"file:///C:/Studia/lab11/data/input_stream/data_8.csv","timestamp":1780323960784,"batchId":5}
+{"path":"file:///C:/Studia/lab11/data/input_stream/data_9.csv","timestamp":1780323970786,"batchId":6}
+{"path":"file:///C:/Studia/lab11/data/input_stream/data_10.csv","timestamp":1780323980788,"batchId":7}
+{"path":"file:///C:/Studia/lab11/data/input_stream/data_11.csv","timestamp":1780323990790,"batchId":8}
+{"path":"file:///C:/Studia/lab11/data/input_stream/data_12.csv","timestamp":1780324752033,"batchId":9}
